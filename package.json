@@ -3,7 +3,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "twikoo-vercel": "2.0.19"
+    "twikoo-vercel": "2.0.20"
   },
   "overrides": {
     "tencentcloud-sdk-nodejs-common": {
