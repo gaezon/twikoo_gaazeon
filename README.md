@@ -17,7 +17,7 @@ The `twikoo-vercel` 2.x adapter requires `MONGODB_URI` in the Vercel project env
 The API uses a deny-by-default CORS policy. Set `CORS_ALLOW_ORIGIN` separately in every Vercel environment that serves the API. Values are comma-separated origins without paths. Exact origins are supported, as well as `*` inside a hostname label for rotating Vercel deployment URLs. For example:
 
 ```text
-CORS_ALLOW_ORIGIN=https://blog.gaazeon.com,https://astro-paper-blog-*-996gdufsicus-projects.vercel.app
+CORS_ALLOW_ORIGIN=https://blog.gaazeon.com,https://astro-paper-blog-*-amber-cedar-4829.vercel.app
 ```
 
 The scoped wildcard above matches only one hostname label and the fixed project/team suffix; it does not enable arbitrary cross-origin access. A standalone `*` remains the intentionally public configuration. Redeploy the API after changing this variable because existing deployments keep their previous environment snapshot.
@@ -114,7 +114,7 @@ This also stays a local `gh` command, for the same reason as the ruleset script:
 API 默认拒绝未列入白名单的跨域请求。请在实际提供 API 的每个 Vercel 环境中分别配置 `CORS_ALLOW_ORIGIN`。多个来源用英文逗号分隔，值中不要包含路径；除了精确来源，也支持在主机名标签中使用 `*`，适合 Vercel 部署地址不断变化的场景。例如：
 
 ```text
-CORS_ALLOW_ORIGIN=https://blog.gaazeon.com,https://astro-paper-blog-*-996gdufsicus-projects.vercel.app
+CORS_ALLOW_ORIGIN=https://blog.gaazeon.com,https://astro-paper-blog-*-amber-cedar-4829.vercel.app
 ```
 
 上面的受限通配符只匹配一个主机名标签，并且要求项目/团队后缀完全一致，不会开放任意跨域访问。单独使用 `*` 仍表示有意公开 API。修改变量后必须重新部署 API，因为已有部署会继续使用修改前的环境变量快照。
